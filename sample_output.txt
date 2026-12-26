@@ -1,0 +1,41 @@
+=== Random Password Generator ===
+
+Password length (8-128): 5
+Error: Password length must be at least 8.
+
+Password length (8-128): abc
+Error: Please enter a whole number, for example 12.
+
+Password length (8-128): 12
+
+Character types:
+  1. Uppercase letters
+  2. Lowercase letters
+  3. Numbers
+  4. Symbols
+Choose at least 2 (example: 1,2,3): 1
+Error: Please select at least 2 different types.
+Choose at least 2 (example: 1,2,3): 1,7
+Error: '7' is not a valid option. Use numbers 1 to 4.
+Choose at least 2 (example: 1,2,3): 1,2,3,4
+
+Your password: [lo'@z\3Thsn
+
+Generate another password? (y/n): y
+
+Password length (8-128): 8
+
+Character types:
+  1. Uppercase letters
+  2. Lowercase letters
+  3. Numbers
+  4. Symbols
+Choose at least 2 (example: 1,2,3): 2,3
+
+Your password: fgvebq5r
+
+Generate another password? (y/n): maybe
+Error: Please enter y or n.
+
+Generate another password? (y/n): n
+Goodbye!
